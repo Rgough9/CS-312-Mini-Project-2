@@ -1,0 +1,16 @@
+body{
+    font-family:Arial, sans-serif;
+    background:lightseagreen;
+    padding:40px;
+    text-align:center;
+}
+h1{
+    color:red;
+}
+form{
+    margin: 20px 0;
+}
+input, button{
+    padding:10px;
+    margin:5px;
+}
